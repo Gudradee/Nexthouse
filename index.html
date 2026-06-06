@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <meta
+    name="description"
+    content="A Next House ajuda pequenas e médias empresas a crescer com branding, marketing, sites sob medida e networking — sem complexidade desnecessária."
+  />
+  <title>Next House — O parceiro estratégico dos negócios do futuro</title>
+
+  <link rel="icon" type="image/png" href="assets/icons/Fundo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ===================== Barra de anúncio ===================== -->
+  <div class="banner" id="banner" data-banner>
+    <div class="banner__inner">
+      <span class="banner__badge">Novo</span>
+      <span class="banner__sep" aria-hidden="true">·</span>
+      <span class="banner__text">Diagnóstico gratuito para destravar o seu negócio</span>
+      <a class="banner__link" href="#contato">Agendar <span aria-hidden="true">→</span></a>
+    </div>
+    <button class="banner__close" aria-label="Fechar aviso" data-banner-close>✕</button>
+  </div>
+
+  <!-- ===================== Navegação ===================== -->
+  <header class="nav" id="nav" data-nav>
+    <div class="nav__inner">
+      <a class="nav__brand" href="#hero" aria-label="Next House — início">
+        <img class="nav__logo-img" src="assets/icons/logo.png" alt="Next House" />
+      </a>
+
+      <nav class="nav__links" aria-label="Navegação principal">
+        <a href="#solucoes">Soluções</a>
+        <a href="#foco">Nosso foco</a>
+        <a href="#como">Como funciona</a>
+        <a href="#comunidade">Comunidade</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contato" class="nav__login">Login</a>
+        <a href="#contato" class="btn btn--light">Falar conosco</a>
+      </div>
+
+      <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" data-nav-mobile>
+      <a href="#solucoes">Soluções</a>
+      <a href="#foco">Nosso foco</a>
+      <a href="#como">Como funciona</a>
+      <a href="#comunidade">Comunidade</a>
+      <a href="#contato" class="btn btn--light">Falar conosco</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <h1 class="hero__title">
+          <span class="line" data-reveal>Soluções que destravam</span>
+          <span class="line" data-reveal>o crescimento</span>
+          <span class="line" data-reveal>do <em>seu negócio</em></span>
+        </h1>
+
+        <p class="hero__lead" data-reveal>
+          Branding, marketing, sites sob medida e uma rede que conecta —
+          para a sua empresa crescer com presença e propósito.
+        </p>
+
+        <div class="hero__actions" data-reveal>
+          <a href="#contato" class="btn btn--light btn--lg">Começar agora</a>
+        </div>
+      </div>
+
+      <!-- Mockups flutuantes da "plataforma" (cards abstratos) -->
+      <div class="hero__showcase" aria-hidden="true">
+        <div class="mock mock--dash" data-reveal>
+          <div class="mock__bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mock__body">
+            <div class="mock__kpis">
+              <div class="mock__kpi"><b>Sites</b><small>Sob medida</small></div>
+              <div class="mock__kpi"><b>Marca</b><small>Identidade</small></div>
+              <div class="mock__kpi"><b>Rede</b><small>Networking</small></div>
+            </div>
+            <div class="mock__chart">
+              <span style="--h:42%"></span><span style="--h:60%"></span>
+              <span style="--h:48%"></span><span style="--h:78%"></span>
+              <span style="--h:66%"></span><span style="--h:92%"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mock mock--card" data-reveal>
+          <p class="mock__label">Presença digital</p>
+          <p class="mock__big">Site no ar</p>
+          <div class="mock__line"></div>
+          <div class="mock__line mock__line--short"></div>
+        </div>
+
+        <div class="mock mock--card mock--accent" data-reveal>
+          <p class="mock__label">Posicionamento</p>
+          <p class="mock__big">Clareza de marca</p>
+          <div class="mock__pill">Branding · Marketing</div>
+        </div>
+      </div>
+
+      <div class="hero__fade" aria-hidden="true"></div>
+      <div class="hero-layers" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===================== Pilares ===================== -->
+    <section class="pillars" id="sobre">
+      <div class="section__head" data-reveal>
+        <h2 class="section__title">
+          Para crescer mais rápido que o mercado, a sua empresa precisa de
+          <em>muito mais que ferramentas</em>.
+        </h2>
+        <p class="section__intro">
+          A Next House combina execução, estratégia e comunidade para resolver
+          o que realmente trava o dia a dia do seu negócio.
+        </p>
+      </div>
+
+      <div class="pillars__grid">
+        <article class="pillar" data-reveal>
+          <div class="pillar__media pillar__media--tech"><span class="pillar__ico">▦</span></div>
+          <h3 class="pillar__title">Sites &amp; presença digital</h3>
+          <p class="pillar__text">Sites institucionais e landing pages sob medida que comunicam o valor do seu negócio.</p>
+        </article>
+        <article class="pillar" data-reveal>
+          <div class="pillar__media pillar__media--strat"><span class="pillar__ico">◍</span></div>
+          <h3 class="pillar__title">Branding &amp; marketing</h3>
+          <p class="pillar__text">Marca clara e presença digital com direção real — nada de pacotes genéricos.</p>
+        </article>
+        <article class="pillar" data-reveal>
+          <div class="pillar__media pillar__media--eco"><span class="pillar__ico">⌘</span></div>
+          <h3 class="pillar__title">Networking &amp; comunidade</h3>
+          <p class="pillar__text">Conexões, capacitação e oportunidades para crescer bem acompanhado.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Marquee ===================== -->
+    <section class="marquee" aria-label="Áreas de atuação">
+      <div class="marquee__track">
+        <ul class="marquee__list">
+          <li>Sites</li><li>Branding</li><li>Marketing</li><li>Networking</li>
+          <li>Identidade visual</li><li>Posicionamento</li><li>Presença digital</li><li>Landing pages</li>
+        </ul>
+        <ul class="marquee__list" aria-hidden="true">
+          <li>Sites</li><li>Branding</li><li>Marketing</li><li>Networking</li>
+          <li>Identidade visual</li><li>Posicionamento</li><li>Presença digital</li><li>Landing pages</li>
+        </ul>
+        <ul class="marquee__list" aria-hidden="true">
+          <li>Sites</li><li>Branding</li><li>Marketing</li><li>Networking</li>
+          <li>Identidade visual</li><li>Posicionamento</li><li>Presença digital</li><li>Landing pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== Features (tabs) ===================== -->
+    <section class="features" id="solucoes">
+      <div class="section__head" data-reveal>
+        <span class="section__tag">Soluções</span>
+        <h2 class="section__title">Tudo o que a sua marca precisa, <em>em um só lugar</em>.</h2>
+      </div>
+
+      <div class="features__split" data-features>
+        <div class="features__tabs" role="tablist" aria-label="Soluções">
+          <button class="feature is-active" data-feature-tab="0" role="tab" aria-selected="true">
+            <span class="feature__ico">▤</span>
+            <span class="feature__name">Desenvolvimento de sites</span>
+            <span class="feature__desc">Sites institucionais e landing pages sob medida para o seu negócio.</span>
+            <a href="#contato" class="feature__more">Saiba mais →</a>
+          </button>
+          <button class="feature" data-feature-tab="1" role="tab" aria-selected="false">
+            <span class="feature__ico">◍</span>
+            <span class="feature__name">Branding &amp; identidade</span>
+            <span class="feature__desc">Clareza de marca e identidade consistente para o mercado.</span>
+            <a href="#contato" class="feature__more">Saiba mais →</a>
+          </button>
+          <button class="feature" data-feature-tab="2" role="tab" aria-selected="false">
+            <span class="feature__ico">▣</span>
+            <span class="feature__name">Marketing &amp; presença</span>
+            <span class="feature__desc">Presença digital e conteúdo pensados a partir do seu negócio.</span>
+            <a href="#contato" class="feature__more">Saiba mais →</a>
+          </button>
+          <button class="feature" data-feature-tab="3" role="tab" aria-selected="false">
+            <span class="feature__ico">◑</span>
+            <span class="feature__name">Networking &amp; comunidade</span>
+            <span class="feature__desc">Conexões, capacitação e oportunidades para crescer junto.</span>
+            <a href="#contato" class="feature__more">Saiba mais →</a>
+          </button>
+        </div>
+
+        <div class="features__preview">
+          <div class="preview is-active" data-feature-panel="0">
+            <div class="preview__glow"></div>
+            <p class="preview__tag">Sites</p>
+            <p class="preview__title">Sites sob medida que comunicam e convertem</p>
+            <div class="preview__lines">
+              <i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <div class="preview" data-feature-panel="1">
+            <div class="preview__glow"></div>
+            <p class="preview__tag">Branding</p>
+            <p class="preview__title">Uma marca que o mercado entende de imediato</p>
+            <div class="preview__brandgrid">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="preview" data-feature-panel="2">
+            <div class="preview__glow"></div>
+            <p class="preview__tag">Marketing</p>
+            <p class="preview__title">Presença digital com propósito</p>
+            <div class="preview__chart">
+              <span style="--h:40%"></span><span style="--h:55%"></span>
+              <span style="--h:50%"></span><span style="--h:72%"></span>
+              <span style="--h:64%"></span><span style="--h:88%"></span>
+            </div>
+          </div>
+          <div class="preview" data-feature-panel="3">
+            <div class="preview__glow"></div>
+            <p class="preview__tag">Networking</p>
+            <p class="preview__title">Uma rede que impulsiona o seu crescimento</p>
+            <div class="preview__brandgrid">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="badges" data-reveal>
+        <span class="badge">Sites institucionais</span>
+        <span class="badge">Landing pages</span>
+        <span class="badge">Identidade visual</span>
+        <span class="badge">Gestão de redes</span>
+        <span class="badge">Conteúdo &amp; social</span>
+        <span class="badge">Posicionamento</span>
+        <span class="badge">Networking</span>
+        <span class="badge">Capacitações</span>
+      </div>
+    </section>
+
+    <!-- ===================== Nosso foco (é / não é) ===================== -->
+    <section class="focus" id="foco">
+      <div class="section__head" data-reveal>
+        <span class="section__tag">Nosso foco</span>
+        <h2 class="section__title">Não é limitação. <em>É especialização.</em></h2>
+        <p class="section__intro">
+          Atuamos exatamente onde agilidade e pragmatismo valem mais.
+        </p>
+      </div>
+
+      <div class="compare">
+        <div class="compare__col compare__col--yes" data-reveal>
+          <h3 class="compare__title">O que a Next House é</h3>
+          <ul class="compare__list">
+            <li>Hub de soluções práticas para a presença e o crescimento do negócio</li>
+            <li>Parceiro que identifica gargalos e resolve com simplicidade</li>
+            <li>Integrador de sites, branding, marketing e networking</li>
+            <li>Ponto de apoio para crescimento, conhecimento e networking</li>
+            <li>Time enxuto que prioriza impacto real sobre complexidade</li>
+          </ul>
+        </div>
+        <div class="compare__col compare__col--no" data-reveal>
+          <h3 class="compare__title">O que a Next House não é</h3>
+          <ul class="compare__list">
+            <li>Uma software house tradicional de grandes projetos sob demanda</li>
+            <li>Uma consultoria teórica que entrega só apresentações</li>
+            <li>Uma agência com pacotes genéricos que ignoram o negócio</li>
+            <li>Uma promessa de soluções milagrosas ou resultados irreais</li>
+            <li>Uma tentativa de substituir grandes estruturas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Faixa de estatística (bloco claro) ===================== -->
+    <section class="statband" data-reveal>
+      <div class="statband__inner">
+        <p class="statband__text">
+          Menos complexidade. <strong>Mais resultado.</strong>
+        </p>
+        <p class="statband__sub">Direção, execução e ferramentas que realmente funcionam.</p>
+        <a href="#contato" class="btn btn--dark btn--lg">Quero começar</a>
+      </div>
+    </section>
+
+    <!-- ===================== Como funciona (etapas) ===================== -->
+    <section class="steps" id="como">
+      <div class="section__head" data-reveal>
+        <span class="section__tag">Como funciona</span>
+        <h2 class="section__title">Do gargalo ao resultado, <em>em etapas claras</em>.</h2>
+      </div>
+
+      <div class="steps__rail" data-swiper="steps">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide step" data-reveal>
+            <span class="step__n">01</span>
+            <h3 class="step__title">Diagnóstico</h3>
+            <p class="step__text">Entendemos o contexto e mapeamos o que realmente trava o negócio.</p>
+          </div>
+          <div class="swiper-slide step" data-reveal>
+            <span class="step__n">02</span>
+            <h3 class="step__title">Plano sob medida</h3>
+            <p class="step__text">Soluções proporcionais ao momento da empresa — sem excessos.</p>
+          </div>
+          <div class="swiper-slide step" data-reveal>
+            <span class="step__n">03</span>
+            <h3 class="step__title">Execução ágil</h3>
+            <p class="step__text">Colocamos site, branding e marketing no ar com foco em impacto.</p>
+          </div>
+          <div class="swiper-slide step" data-reveal>
+            <span class="step__n">04</span>
+            <h3 class="step__title">Crescimento contínuo</h3>
+            <p class="step__text">Acompanhamento, conteúdo e comunidade para evoluir sempre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Comunidade ===================== -->
+    <section class="community" id="comunidade">
+      <div class="community__text" data-reveal>
+        <span class="section__tag">Comunidade</span>
+        <h2 class="section__title">Crescer também é estar <em>bem acompanhado</em>.</h2>
+        <p class="section__intro">
+          Mais do que entregar projetos, a Next House conecta empresas a
+          conhecimento, capacitações e oportunidades de networking.
+        </p>
+        <ul class="community__list">
+          <li>Capacitações e conteúdos práticos</li>
+          <li>Troca entre empresas em momentos parecidos</li>
+          <li>Acesso a parceiros e novas oportunidades</li>
+        </ul>
+      </div>
+      <blockquote class="community__quote" data-reveal>
+        <p>“Nosso objetivo não é prometer demais, mas entregar exatamente o que gera impacto.”</p>
+        <footer>— Next House</footer>
+      </blockquote>
+    </section>
+
+    <!-- ===================== CTA final com órbitas ===================== -->
+    <section class="finalcta" id="contato">
+      <div class="orbit" aria-hidden="true">
+        <span class="orbit__ring orbit__ring--1"></span>
+        <span class="orbit__ring orbit__ring--2"></span>
+        <span class="orbit__ring orbit__ring--3"></span>
+        <span class="orbit__icon orbit__icon--a">⚙︎</span>
+        <span class="orbit__icon orbit__icon--b">◍</span>
+        <span class="orbit__icon orbit__icon--c">▣</span>
+        <span class="orbit__icon orbit__icon--d">◎</span>
+      </div>
+
+      <div class="finalcta__inner" data-reveal>
+        <h2 class="finalcta__title">Seja um <em>parceiro estratégico</em> da Next House</h2>
+        <p class="finalcta__lead">
+          Conte o que está travando hoje. Respondemos com direção, execução
+          e soluções proporcionais ao seu momento.
+        </p>
+
+        <form class="form" data-form novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Nome</span>
+              <input type="text" name="nome" class="field__input" placeholder="Seu nome" required />
+            </label>
+            <label class="field">
+              <span class="field__label">E-mail</span>
+              <input type="email" name="email" class="field__input" placeholder="voce@empresa.com" required />
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">Como podemos ajudar?</span>
+            <textarea name="mensagem" class="field__input field__input--area" rows="3" placeholder="Descreva o gargalo ou objetivo do seu negócio" required></textarea>
+          </label>
+          <button type="submit" class="btn btn--light btn--lg form__submit">Enviar mensagem</button>
+          <p class="form__feedback" data-form-feedback role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img class="footer__logo-img" src="assets/icons/logo.png" alt="Next House" />
+        <p class="footer__tagline">O parceiro estratégico dos negócios do futuro.</p>
+      </div>
+      <nav class="footer__links" aria-label="Rodapé">
+        <a href="#solucoes">Soluções</a>
+        <a href="#foco">Nosso foco</a>
+        <a href="#como">Como funciona</a>
+        <a href="#comunidade">Comunidade</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <p class="footer__copy">© <span data-year></span> Next House. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- ===================== Scripts (aprimoramento progressivo) ===================== -->
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/swiper-bundle.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
